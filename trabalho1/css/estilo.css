@@ -1,0 +1,12 @@
+h1,h2,h3{color:blue;
+text-decoration: underline;
+text-align: center;
+}
+body{color:green}
+.ouro {color:gold}
+
+body{
+    font-family: "Bebas Neue", sans-serif;
+}
+p::first-letter {font-size: 200%;}
+footer{font-size: 11px;}
